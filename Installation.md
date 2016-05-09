@@ -23,6 +23,6 @@ You must add `"uepg/laravel-sybase": "1.*"`, like this:
 Save and open prompt/bash/whatever in your laravel's folder project and run:
 `composer update`
 
-** Add dependencies and config
+##Add dependencies and config
 Add to your providers in ./config./app.php: Uepg\LaravelSybase\Database\SybaseServiceProvider::class
 Update your ./config./database.php's default driver to sqlsrv or your custom odbc.
